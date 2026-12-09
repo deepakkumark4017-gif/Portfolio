@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-opal-pi-kkxsttom7c.vercel.app/sitemap.xml
